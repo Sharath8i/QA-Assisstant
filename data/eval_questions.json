@@ -1,0 +1,14 @@
+[
+  {"question": "How many paid earned leave days do employees get each year?", "expected_keywords": ["18 days"]},
+  {"question": "How many unused leave days can be carried forward?", "expected_keywords": ["10 unused"]},
+  {"question": "When is a medical certificate needed for sick leave?", "expected_keywords": ["medical certificate", "2 consecutive days"]},
+  {"question": "How long is paternity leave?", "expected_keywords": ["10 working days"]},
+  {"question": "How many days a week can I work from home?", "expected_keywords": ["2 days per week"]},
+  {"question": "What is the hotel limit in metro cities?", "expected_keywords": ["4,000 per night"]},
+  {"question": "What is the deadline to submit an expense claim?", "expected_keywords": ["15 days"]},
+  {"question": "How long must my password be?", "expected_keywords": ["12 characters"]},
+  {"question": "Who do I report a lost laptop to and how quickly?", "expected_keywords": ["24 hours"]},
+  {"question": "How much health insurance cover do employees get?", "expected_keywords": ["5,00,000"]},
+  {"question": "What is the referral bonus amount?", "expected_keywords": ["25,000"]},
+  {"question": "What is the notice period after confirmation?", "expected_keywords": ["60 days"]}
+]
